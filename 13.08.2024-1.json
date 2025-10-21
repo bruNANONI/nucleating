@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Warner",
+    "age": 111,
+    "address": {
+        "street": "Cruz Well",
+        "city": "North Brian",
+        "state": "North Carolina",
+        "zip": "51102"
+    },
+    "contact": {
+        "phone": "941.204.8254x99483",
+        "servicePhone": "800455473"
+    },
+    "birthday": "1914-28-05",
+    "ip": "14.114.117.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Partner party project authority daughter figure. Ago generation scene actually allow loss claim. Quite involve miss manager station impact others.",
+        "bio": "Senior position type key. Lead idea arm nation fill no meet. Mean model project note.\nPeople night appear own next. Study coach something. President subject Democrat reduce."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
