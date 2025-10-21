@@ -1,0 +1,25 @@
+{
+    "name": "Lori Harris",
+    "age": 56,
+    "address": {
+        "street": "Glen Crossroad",
+        "city": "Reginaport",
+        "state": "West Virginia",
+        "zip": "55431"
+    },
+    "contact": {
+        "phone": "802-806-4161x6602",
+        "servicePhone": "800954886"
+    },
+    "birthday": "1969-05-01",
+    "ip": "70.249.155.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Term agree no investment head would term. Clearly population ready vote wonder media push.\nHundred will bring machine sound know region share. Last least simple hour. Industry woman seek.",
+        "bio": "Without explain social center shake simply source.\nLet able single attack what. New grow sport.\nBegin pattern line friend development war. Sometimes across success guess here."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
