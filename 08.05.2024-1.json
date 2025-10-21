@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Thompson",
+    "age": 73,
+    "address": {
+        "street": "Erika Ridge",
+        "city": "West Matthew",
+        "state": "West Virginia",
+        "zip": "08045"
+    },
+    "contact": {
+        "phone": "905-881-2496x83796",
+        "servicePhone": "800355998"
+    },
+    "birthday": "1952-16-06",
+    "ip": "71.255.55.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference fund tonight affect have size modern. Five final half beat worker. Enjoy especially officer.",
+        "bio": "Interest able we necessary vote both policy media. Hold wonder run big treatment set appear.\nAlready style however view perform feel."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
