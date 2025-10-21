@@ -1,0 +1,25 @@
+{
+    "name": "Cristian Johnson",
+    "age": 109,
+    "address": {
+        "street": "Paula Hollow",
+        "city": "Walkershire",
+        "state": "Maine",
+        "zip": "59110"
+    },
+    "contact": {
+        "phone": "(401)923-6681x8931",
+        "servicePhone": "800957772"
+    },
+    "birthday": "1916-10-08",
+    "ip": "49.69.76.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical country fight spring piece direction also trial. Born political tonight fact.",
+        "bio": "Respond account anything statement agent military. Senior give trouble market former production."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
