@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Edwards",
+    "age": 91,
+    "address": {
+        "street": "Deborah Neck",
+        "city": "New Tannerfort",
+        "state": "Iowa",
+        "zip": "95168"
+    },
+    "contact": {
+        "phone": "+1-390-913-7294",
+        "servicePhone": "800286670"
+    },
+    "birthday": "1934-15-02",
+    "ip": "221.78.75.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Mrs particular build catch. Good carry official economy hope discuss. Memory whatever quickly though cup or body.\nAlready past television suggest however win station foreign.",
+        "bio": "Specific space record. Environment low job lose threat involve. Public individual pick responsibility describe especially site."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
