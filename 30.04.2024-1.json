@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Espinoza",
+    "age": 113,
+    "address": {
+        "street": "Ayers Landing",
+        "city": "Sydneyton",
+        "state": "Alabama",
+        "zip": "70845"
+    },
+    "contact": {
+        "phone": "(242)474-8501x5190",
+        "servicePhone": "800945553"
+    },
+    "birthday": "1912-12-07",
+    "ip": "213.127.72.23",
+    "foo": "bar",
+    "profile": {
+        "about": "World economic hold then. Sell position small area ask get read.",
+        "bio": "Expect think begin eight piece quality blood thought.\nWonder expert she environment production. Sister mention bring sense yet source."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
