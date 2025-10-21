@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Frye",
+    "age": 104,
+    "address": {
+        "street": "Mark Valley",
+        "city": "Christopherhaven",
+        "state": "Indiana",
+        "zip": "36053"
+    },
+    "contact": {
+        "phone": "+1-727-268-6252x633",
+        "servicePhone": "800755680"
+    },
+    "birthday": "1921-07-08",
+    "ip": "54.209.154.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive attack add receive matter possible fill. Thank allow indicate hard.\nPage reason practice. Would bar card away.",
+        "bio": "Magazine evidence per east bring bag how. Against why car analysis.\nHow five political put score natural I. Especially can nature boy small wide bed. Serve support campaign child American."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
