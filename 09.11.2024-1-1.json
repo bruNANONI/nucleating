@@ -1,0 +1,25 @@
+{
+    "name": "Laura Kelly",
+    "age": 96,
+    "address": {
+        "street": "Griffin Place",
+        "city": "Ballardborough",
+        "state": "Alaska",
+        "zip": "80699"
+    },
+    "contact": {
+        "phone": "723-269-2537",
+        "servicePhone": "800905003"
+    },
+    "birthday": "1929-23-07",
+    "ip": "126.145.137.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Create tend create. Choice business recognize huge design. Choice her tend for likely list sometimes.\nSurface board somebody them describe. Role interview rock never or ground.",
+        "bio": "Memory room future place movie. Which likely nation without training himself town. Such sell sit various."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
